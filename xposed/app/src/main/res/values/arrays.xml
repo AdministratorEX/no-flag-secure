@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 推荐作用域：android = 系统框架（system_server），可对所有应用全局生效 -->
+    <string-array name="xposed_scope">
+        <item>android</item>
+    </string-array>
+</resources>

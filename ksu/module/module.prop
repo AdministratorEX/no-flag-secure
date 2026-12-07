@@ -1,0 +1,6 @@
+id=noflagsecure
+name=NoFlagSecure 解除截屏限制
+version=v1.1.0
+versionCode=2
+author=NoFlagSecure
+description=解除应用 FLAG_SECURE 截屏限制（截图/录屏/投屏）。刷入并重启后会自动安装 NoFlagSecure（LSPosed 模块），在 LSPosed 中启用并勾选「系统框架」即可全局生效。
